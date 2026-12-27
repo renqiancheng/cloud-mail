@@ -57,3 +57,17 @@ new_sqlite_classes = ["MailHub"]
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
+
+# --- Deployment bindings for mail.tbv.cc (appended; upstream template above untouched) ---
+[[d1_databases]]
+binding = "db"
+database_name = "cloud-mail"
+database_id = "e1243358-b507-4e62-b326-339802f8c99c"
+
+[[kv_namespaces]]
+binding = "kv"
+id = "cccae0dc24c940999edba826c68085f7"
+
+[[r2_buckets]]
+binding = "r2"
+bucket_name = "cloud-mail"
